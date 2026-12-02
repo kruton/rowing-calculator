@@ -251,7 +251,7 @@ importers:
         version: 1.4.0
       '@vitejs/plugin-react':
         specifier: 6.3.0
-        version: 6.3.0(vite@8.4.0(esbuild@0.28.1)(terser@5.37.0))
+        version: 6.3.0(vite@8.4.0(esbuild@0.28.1)(terser@5.51.4))
       babel-jest:
         specifier: 30.4.1
         version: 30.4.1(@babel/core@8.1.4)(supports-color@8.1.1)
@@ -287,10 +287,10 @@ importers:
         version: 29.4.15(@babel/core@8.1.4)(@jest/transform@30.4.1(supports-color@8.1.1))(@jest/types@30.4.1)(@typescript/typescript6@6.0.2)(babel-jest@30.4.1(@babel/core@8.1.4)(supports-color@8.1.1))(esbuild@0.28.1)(jest-util@30.4.1)(jest@30.4.2(@types/node@22.10.1)(babel-plugin-macros@3.1.0)(supports-color@8.1.1))
       vite:
         specifier: 8.4.0
-        version: 8.4.0(esbuild@0.28.1)(terser@5.37.0)
+        version: 8.4.0(esbuild@0.28.1)(terser@5.51.4)
       vite-plugin-html:
         specifier: 3.2.2
-        version: 3.2.2(vite@8.4.0(esbuild@0.28.1)(terser@5.37.0))
+        version: 3.2.2(vite@8.4.0(esbuild@0.28.1)(terser@5.51.4))
 
 packages:
 
@@ -4452,8 +4452,8 @@ packages:
     resolution: {integrity: sha512-+XZ+r1XGIJGeQk3VvXhT6xx/VpbHsRzsTkGgF6E5RX9TTXD0118l87puaEBZ566FhqblC6U0d4XnubznJDm30A==}
     engines: {node: ^14.18.0 || >=16.0.0}
 
-  terser@5.37.0:
-    resolution: {integrity: sha512-B8wRRkmre4ERucLM/uXx4MOV5cbnOlVAqUst+1+iLKPI0dOgFO28f84ptoQt9HEI537PMzfYa/d+GEPKTRXmYA==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -6946,10 +6946,10 @@ snapshots:
 
   '@visulima/boxen@5.0.0': {}
 
-  '@vitejs/plugin-react@6.3.0(vite@8.4.0(esbuild@0.28.1)(terser@5.37.0))':
+  '@vitejs/plugin-react@6.3.0(vite@8.4.0(esbuild@0.28.1)(terser@5.51.4))':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
-      vite: 8.4.0(esbuild@0.28.1)(terser@5.37.0)
+      vite: 8.4.0(esbuild@0.28.1)(terser@5.51.4)
 
   '@zag-js/accordion@1.47.0':
     dependencies:
@@ -8596,7 +8596,7 @@ snapshots:
       he: 1.2.0
       param-case: 3.0.4
       relateurl: 0.2.7
-      terser: 5.37.0
+      terser: 5.51.4
 
   http-proxy-agent@7.0.2(supports-color@8.1.1):
     dependencies:
@@ -9949,7 +9949,7 @@ snapshots:
     dependencies:
       '@pkgr/core': 0.2.7
 
-  terser@5.37.0:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.6
       acorn: 8.16.0
@@ -10155,7 +10155,7 @@ snapshots:
 
   verkit@0.5.0: {}
 
-  vite-plugin-html@3.2.2(vite@8.4.0(esbuild@0.28.1)(terser@5.37.0)):
+  vite-plugin-html@3.2.2(vite@8.4.0(esbuild@0.28.1)(terser@5.51.4)):
     dependencies:
       '@rollup/pluginutils': 4.2.1
       colorette: 2.0.20
@@ -10169,9 +10169,9 @@ snapshots:
       html-minifier-terser: 6.1.0
       node-html-parser: 5.4.2
       pathe: 0.2.0
-      vite: 8.4.0(esbuild@0.28.1)(terser@5.37.0)
+      vite: 8.4.0(esbuild@0.28.1)(terser@5.51.4)
 
-  vite@8.4.0(esbuild@0.28.1)(terser@5.37.0):
+  vite@8.4.0(esbuild@0.28.1)(terser@5.51.4):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -10182,7 +10182,7 @@ snapshots:
       esbuild: 0.28.1
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
-      terser: 5.37.0
+      terser: 5.51.4
 
   w3c-xmlserializer@5.0.0:
     dependencies:
